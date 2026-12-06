@@ -1,6 +1,6 @@
 # Kirsten Karchmer
 
-Founder of **Conceivable**. I spent 25 years as a reproductive acupuncturist, reading the cycles of more than ten thousand women. Now I build the software that does it at scale.
+Founder of **Conceivable**. I've spent 26 years helping women trying to conceive and have read the cycles of well over ten thousand of them. Now I build the software that does it at scale.
 
 I came to engineering from the clinic. These days I'm in the terminal about ten hours a day, building the product I spent two decades wishing existed.
 
